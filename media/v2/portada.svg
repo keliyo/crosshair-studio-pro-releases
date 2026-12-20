@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="336" viewBox="0 0 1280 336" role="img" aria-labelledby="name">
-  <title id="name">Crosshair Studio Pro · Diseña y calibra tu mira en Windows</title>
+  <title id="name">Crosshair Studio Pro 2.0 · Vista previa del editor de miras para Windows</title>
   <defs>
     <linearGradient id="sky" x1="0" x2="1" y1="0" y2=".46">
-      <stop stop-color="#0b1324"/><stop offset=".52" stop-color="#101e36"/><stop offset="1" stop-color="#0b2433"/>
+      <stop stop-color="#171a25"/><stop offset=".52" stop-color="#152438"/><stop offset="1" stop-color="#142943"/>
     </linearGradient>
     <radialGradient id="halo">
-      <stop stop-color="#178294" stop-opacity=".42"/><stop offset="1" stop-color="#0c819b" stop-opacity="0"/>
+      <stop stop-color="#298dff" stop-opacity=".53"/><stop offset="1" stop-color="#2089f9" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="title" x2=".95" y2=".2">
-      <stop stop-color="#a0ffe0"/><stop offset="1" stop-color="#4ee6ef"/>
+      <stop stop-color="#a8edff"/><stop offset="1" stop-color="#56b5ff"/>
     </linearGradient>
     <pattern id="grid" width="32" height="32" x="14" y="8" patternUnits="userSpaceOnUse">
       <path d="M0 32V0H32" stroke="#abd3e9" stroke-opacity=".13" fill="none"/>
@@ -102,16 +102,17 @@
       <path transform="rotate(350)" d="M0 -139v5" opacity="0.28"/>
       <path transform="rotate(355)" d="M0 -139v5" opacity="0.28"/>
       </g>
-      <g stroke="#59ffcf" stroke-width="13" stroke-linecap="round">
-        <path d="M-72 0h44m56 0h44M0-72v44m0 56v44" stroke-width="28" opacity=".08"/>
+      <g stroke="#f8fcff" stroke-width="12" stroke-linecap="round">
+        <path d="M-72 0h44m56 0h44M0-72v44m0 56v44" stroke-width="39" opacity=".05"/>
+        <path d="M-72 0h44m56 0h44M0-72v44m0 56v44" stroke-width="24" opacity=".22"/>
         <path d="M-72 0h44m56 0h44M0-72v44m0 56v44"/>
       </g>
       <circle r="5.5" fill="white"/>
     </g>
     <g transform="translate(62 68)">
-      <g transform="translate(17 0)" fill="#71ebda"><path d="M-16-12l14-2v13h-14zm17-2 16-2v15H1zm-17 16h14v13l-14-2zm17 0h16v16L1 15z"/></g>
-      <text x="54" y="8" font-size="21" font-weight="600" letter-spacing="3.5" fill="#8bd8db">WINDOWS  /  64 BITS</text>
-      <text x="-3" y="114" font-size="78" font-weight="700" letter-spacing="-3.4" fill="#f3f8ff">Crosshair Studio<tspan fill="url(#title)"> Pro</tspan></text>
+      <circle cx="10" r="9" fill="#ff6057"/><circle cx="40" r="9" fill="#ffbd2e"/><circle cx="70" r="9" fill="#28c840"/>
+      <text x="106" y="8" font-size="21" font-weight="600" letter-spacing="3" fill="#97d7ff">VISTA PREVIA  ·  WINDOWS X64</text>
+      <text x="-3" y="114" font-size="69" font-weight="700" letter-spacing="-2.7" fill="#f3f8ff">Crosshair Studio Pro<tspan fill="url(#title)"> 2.0</tspan></text>
       <text x="1" y="175" font-size="30" fill="#c1d5e8">Diseña tu mira y ajústala píxel a píxel.</text>
     </g>
     <rect x=".75" y=".75" width="1278.5" height="334.5" rx="26" fill="none" stroke="#396074" stroke-opacity=".55" stroke-width="1.5"/>
