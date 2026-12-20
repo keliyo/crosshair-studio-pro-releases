@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="212" viewBox="0 0 1200 212" role="img" aria-label="Crosshair Studio Pro 2.0 · Editor de miras para Windows x64">
+  <rect width="1200" height="212" fill="#1c1f22"/>
+  <g fill="#ff6137" transform="translate(116 106)">
+    <path d="M-5-51H5V-15H-5ZM-5 15H5V51H-5ZM-51-5H-15V5H-51ZM15-5H51V5H15Z"/>
+    <rect x="-4" y="-4" width="8" height="8"/>
+  </g>
+  <g font-family="Segoe UI,Arial,Helvetica,sans-serif">
+    <text x="219" y="106" font-size="61" font-weight="700" fill="#f3f5f7" letter-spacing="-2">Crosshair Studio Pro</text>
+    <text x="222" y="151" font-size="26" fill="#bac1ca">Editor de miras para Windows x64</text>
+    <text x="1134" y="115" font-size="26" font-weight="600" text-anchor="end" fill="#ff7047">2.0  /  ALFA 6</text>
+  </g>
+</svg>

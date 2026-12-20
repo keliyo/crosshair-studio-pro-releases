@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="176" height="52" viewBox="0 0 176 52" role="img" aria-label="Pedir ayuda">
-  <rect x=".5" y=".5" width="175" height="51" rx="13" fill="#132339" stroke="#3e5b74"/>
-  <g transform="translate(18 14)" fill="none" stroke="#80ebdc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18l-2 4v-9a9 9 0 1 1 4 6zM9 9a3 3 0 1 1 4 3l-1 1v1m0 3h0"/></g>
-  <text x="53" y="32" fill="#edf8ff" font-size="17" font-weight="600" font-family="Segoe UI,Arial,Helvetica,sans-serif">Pedir ayuda</text>
-</svg>
